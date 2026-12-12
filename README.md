@@ -8,7 +8,7 @@ vNode manages Linux containers and virtual machines through Incus. This reposito
 
 Authorized operators need a Linux amd64 or arm64 host with glibc 2.39 or newer, systemd, Bash, curl, tar, gzip, awk, sha256sum and root or sudo access.
 
-Once a [stable release](https://github.com/VertexHosting/vNode-releases/releases/latest) is available, run this from an interactive terminal on the host.
+To install the [latest stable release](https://github.com/VertexHosting/vNode-releases/releases/latest), run this from an interactive terminal on the host.
 
 ```bash
 curl -fsSL https://vnode.vertexapp.net/installer | bash
@@ -40,7 +40,7 @@ Keep both executables together. Run `./vnode install --help` for unattended opti
 
 ## VPNs and stalled downloads
 
-**Upcoming feature, unavailable in v0.1.1.** If HTTPS downloads stall behind a VPN, run `vnode doctor` to compare Incus bridge MTUs with the outbound network. Install iproute2 on the host for automatic route detection.
+**Available since v0.1.2.** If HTTPS downloads stall behind a VPN, run `vnode doctor` to compare Incus bridge MTUs with the outbound network. Install iproute2 on the host for automatic route detection.
 
 New vNode bridges use the detected MTU up to 1500 bytes. To override detection, set `INCUS_NETWORK_MTU=1420` in the service environment and restart vNode. Use the actual MTU of your tunnel. Existing bridges and shared profiles are left unchanged.
 
