@@ -6,7 +6,7 @@ vNode manages Linux containers and virtual machines through Incus. This reposito
 
 ## Install
 
-Authorized operators need a Linux amd64 or arm64 host with glibc, systemd, Bash, curl, tar, gzip, awk, sha256sum and root or sudo access.
+Authorized operators need a Linux amd64 or arm64 host with glibc 2.39 or newer, systemd, Bash, curl, tar, gzip, awk, sha256sum and root or sudo access.
 
 Once a [stable release](https://github.com/VertexHosting/vNode-releases/releases/latest) is available, run this from an interactive terminal on the host.
 
