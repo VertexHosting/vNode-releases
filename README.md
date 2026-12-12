@@ -37,3 +37,11 @@ awk -v file="$archive" '$2 == file' SHA256SUMS | sha256sum -c - &&
 ```
 
 Keep both executables together. Run `./vnode install --help` for unattended options. For upgrades, back up your configuration and database first. Use `--replace` with the original installation directory to retain the existing configuration.
+
+## VPNs and stalled downloads
+
+**Upcoming feature, unavailable in v0.1.1.** If HTTPS downloads stall behind a VPN, run `vnode doctor` to compare Incus bridge MTUs with the outbound network. Install iproute2 on the host for automatic route detection.
+
+New vNode bridges use the detected MTU up to 1500 bytes. To override detection, set `INCUS_NETWORK_MTU=1420` in the service environment and restart vNode. Use the actual MTU of your tunnel. Existing bridges and shared profiles are left unchanged.
+
+For Linux guests with a single inherited network interface on the default profile, vNode can lower the guest MTU at startup and before blueprint installation. This requires guest command execution and the `ip` utility. The adjustment lasts until the guest resets its network. Review custom networks and split tunnels manually.
