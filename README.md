@@ -2,7 +2,7 @@
 
 vNode manages Linux containers and virtual machines through Incus. This repository distributes prebuilt Linux releases and installation instructions.
 
-**Authorization required.** vNode is proprietary. Publication grants no permission to use, copy, modify or redistribute vNode. Obtain written authorization from Vertex Hosting before installing or using it.
+**Authorization required.** vNode is proprietary. Publication grants no permission to use, copy, modify or redistribute vNode. To request permission to view the source code or run vNode, [contact Adrian](https://adr-ian.dev/contact). Wait for written approval before installing or using vNode.
 
 ## Install
 
@@ -11,7 +11,7 @@ Authorized operators need a Linux amd64 or arm64 host with glibc 2.39 or newer, 
 Once a [stable release](https://github.com/VertexHosting/vNode-releases/releases/latest) is available, run this from an interactive terminal on the host.
 
 ```bash
-curl -fsSL https://github.com/VertexHosting/vNode-releases/releases/latest/download/install.sh | bash
+curl -fsSL https://vnode.vertexapp.net/installer | bash
 ```
 
 The installer selects the CPU architecture and verifies the archive against the release checksums. It keeps existing Incus installations. On APT systems it can offer to install Incus and initialize storage and networking. On other systems, install and initialize Incus first.
